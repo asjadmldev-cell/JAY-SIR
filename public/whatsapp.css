@@ -9,6 +9,8 @@
     flex-direction: column;
     align-items: center;
     gap: 8px;
+    border: none;
+    outline: none;
 }
 
 .whatsapp-button {
@@ -22,28 +24,42 @@
     box-shadow: 0 4px 20px rgba(37, 211, 102, 0.5);
     cursor: pointer;
     transition: all 0.3s ease;
-    border: none;
-    outline: none;
+    border: none !important;
+    outline: none !important;
     text-decoration: none;
     position: relative;
+}
+
+.whatsapp-button::before,
+.whatsapp-button::after {
+    display: none !important;
 }
 
 .whatsapp-button:hover {
     transform: scale(1.1);
     box-shadow: 0 6px 30px rgba(37, 211, 102, 0.7);
     background: #20BA5A; /* Slightly darker on hover */
+    border: none !important;
+    outline: none !important;
 }
 
 .whatsapp-button:active {
     transform: scale(0.95);
+    border: none !important;
+    outline: none !important;
 }
 
 .whatsapp-icon {
     width: 36px;
     height: 36px;
     filter: brightness(0) invert(1); /* Makes icon pure white */
-    border: none;
-    outline: none;
+    border: none !important;
+    outline: none !important;
+}
+
+.whatsapp-icon path {
+    border: none !important;
+    outline: none !important;
 }
 
 /* WhatsApp label */
@@ -78,6 +94,31 @@
     100% {
         box-shadow: 0 4px 20px rgba(37, 211, 102, 0.5);
     }
+}
+
+/* Hide any arrow or additional elements */
+.whatsapp-float::before,
+.whatsapp-float::after,
+.whatsapp-button svg::before,
+.whatsapp-button svg::after {
+    display: none !important;
+    content: none !important;
+}
+
+/* Remove any default link styling */
+a.whatsapp-button {
+    text-decoration: none !important;
+    border: none !important;
+    outline: none !important;
+}
+
+a.whatsapp-button:visited,
+a.whatsapp-button:link,
+a.whatsapp-button:hover,
+a.whatsapp-button:active {
+    border: none !important;
+    outline: none !important;
+    text-decoration: none !important;
 }
 
 /* Tooltip */
@@ -158,10 +199,22 @@
 }
 
 /* Accessibility */
-.whatsapp-button:focus {
-    outline: none;
+.whatsapp-button:focus,
+.whatsapp-button:focus-visible,
+.whatsapp-button:focus-within {
+    outline: none !important;
+    border: none !important;
 }
 
 .whatsapp-button:focus:not(:focus-visible) {
-    outline: none;
+    outline: none !important;
+    border: none !important;
+}
+
+/* Remove all possible borders and outlines */
+* .whatsapp-button,
+* .whatsapp-icon,
+* .whatsapp-float {
+    border: none !important;
+    outline: none !important;
 }
