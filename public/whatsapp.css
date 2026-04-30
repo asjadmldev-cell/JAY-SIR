@@ -1,4 +1,4 @@
-/* WhatsApp Floating Button Styles - Professional Luxury Design */
+/* WhatsApp Floating Button Styles - Official Branding */
 .whatsapp-float {
     position: fixed;
     bottom: 30px;
@@ -15,14 +15,14 @@
 .whatsapp-button {
     width: 60px;
     height: 60px;
-    background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%); /* Professional dark blue gradient */
+    background: #25D366; /* Official WhatsApp green */
     border-radius: 50%;
     display: flex;
     align-items: center;
     justify-content: center;
-    box-shadow: 0 8px 24px rgba(30, 58, 138, 0.25), 0 4px 12px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
     cursor: pointer;
-    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    transition: all 0.3s ease;
     border: none !important;
     outline: none !important;
     text-decoration: none;
@@ -36,15 +36,15 @@
 
 .whatsapp-button:hover {
     transform: translateY(-2px);
-    box-shadow: 0 12px 32px rgba(30, 58, 138, 0.3), 0 6px 16px rgba(0, 0, 0, 0.15);
-    background: linear-gradient(135deg, #1e40af 0%, #60a5fa 100%);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+    background: #20BA5A; /* Slightly darker green on hover */
     border: none !important;
     outline: none !important;
 }
 
 .whatsapp-button:active {
     transform: translateY(0);
-    box-shadow: 0 4px 16px rgba(30, 58, 138, 0.2);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
     border: none !important;
     outline: none !important;
 }
@@ -64,14 +64,14 @@
 
 /* WhatsApp label */
 .whatsapp-label {
-    background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+    background: #25D366; /* Official WhatsApp green */
     color: white;
     padding: 6px 12px;
     border-radius: 20px;
     font-size: 12px;
     font-weight: 600;
     white-space: nowrap;
-    box-shadow: 0 4px 12px rgba(30, 58, 138, 0.2);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
     opacity: 0;
     transform: translateY(-10px);
     transition: all 0.3s ease;
@@ -121,7 +121,7 @@ a.whatsapp-button:active {
     font-size: 14px;
     font-weight: 500;
     white-space: nowrap;
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12), 0 4px 12px rgba(0, 0, 0, 0.08);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
     opacity: 0;
     visibility: hidden;
     transition: all 0.3s ease;
@@ -227,16 +227,16 @@ svg.whatsapp-icon * {
     stroke: none;
 }
 
-/* Override any global link styles - Professional shadows only */
+/* Override any global link styles - Keep official WhatsApp green */
 a[class*="whatsapp"] {
     border: none !important;
     outline: none !important;
     text-decoration: none !important;
-    box-shadow: 0 8px 24px rgba(30, 58, 138, 0.25) !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15) !important;
 }
 
 a[class*="whatsapp"]:hover {
-    box-shadow: 0 12px 32px rgba(30, 58, 138, 0.3) !important;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2) !important;
     border: none !important;
     outline: none !important;
 }
