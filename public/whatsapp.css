@@ -1,10 +1,9 @@
-/* WhatsApp Floating Button Styles */
+/* WhatsApp Floating Button Styles - Professional Luxury Design */
 .whatsapp-float {
     position: fixed;
     bottom: 30px;
     right: 30px;
     z-index: 9999;
-    animation: pulse-whatsapp 2s infinite;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -16,14 +15,14 @@
 .whatsapp-button {
     width: 60px;
     height: 60px;
-    background: #25D366; /* Official WhatsApp green */
+    background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%); /* Professional dark blue gradient */
     border-radius: 50%;
     display: flex;
     align-items: center;
     justify-content: center;
-    box-shadow: 0 4px 20px rgba(37, 211, 102, 0.5);
+    box-shadow: 0 8px 24px rgba(30, 58, 138, 0.25), 0 4px 12px rgba(0, 0, 0, 0.1);
     cursor: pointer;
-    transition: all 0.3s ease;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
     border: none !important;
     outline: none !important;
     text-decoration: none;
@@ -36,15 +35,16 @@
 }
 
 .whatsapp-button:hover {
-    transform: scale(1.1);
-    box-shadow: 0 6px 30px rgba(37, 211, 102, 0.7);
-    background: #20BA5A; /* Slightly darker on hover */
+    transform: translateY(-2px);
+    box-shadow: 0 12px 32px rgba(30, 58, 138, 0.3), 0 6px 16px rgba(0, 0, 0, 0.15);
+    background: linear-gradient(135deg, #1e40af 0%, #60a5fa 100%);
     border: none !important;
     outline: none !important;
 }
 
 .whatsapp-button:active {
-    transform: scale(0.95);
+    transform: translateY(0);
+    box-shadow: 0 4px 16px rgba(30, 58, 138, 0.2);
     border: none !important;
     outline: none !important;
 }
@@ -64,14 +64,14 @@
 
 /* WhatsApp label */
 .whatsapp-label {
-    background: #25D366;
+    background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
     color: white;
     padding: 6px 12px;
     border-radius: 20px;
     font-size: 12px;
     font-weight: 600;
     white-space: nowrap;
-    box-shadow: 0 2px 10px rgba(37, 211, 102, 0.3);
+    box-shadow: 0 4px 12px rgba(30, 58, 138, 0.2);
     opacity: 0;
     transform: translateY(-10px);
     transition: all 0.3s ease;
@@ -81,19 +81,6 @@
 .whatsapp-float:hover .whatsapp-label {
     opacity: 1;
     transform: translateY(0);
-}
-
-/* Pulse animation */
-@keyframes pulse-whatsapp {
-    0% {
-        box-shadow: 0 4px 20px rgba(37, 211, 102, 0.5);
-    }
-    50% {
-        box-shadow: 0 4px 30px rgba(37, 211, 102, 0.8), 0 0 0 15px rgba(37, 211, 102, 0.1);
-    }
-    100% {
-        box-shadow: 0 4px 20px rgba(37, 211, 102, 0.5);
-    }
 }
 
 /* Hide any arrow or additional elements */
@@ -134,7 +121,7 @@ a.whatsapp-button:active {
     font-size: 14px;
     font-weight: 500;
     white-space: nowrap;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12), 0 4px 12px rgba(0, 0, 0, 0.08);
     opacity: 0;
     visibility: hidden;
     transition: all 0.3s ease;
@@ -240,16 +227,16 @@ svg.whatsapp-icon * {
     stroke: none;
 }
 
-/* Override any global link styles */
+/* Override any global link styles - Professional shadows only */
 a[class*="whatsapp"] {
     border: none !important;
     outline: none !important;
     text-decoration: none !important;
-    box-shadow: 0 4px 20px rgba(37, 211, 102, 0.5) !important;
+    box-shadow: 0 8px 24px rgba(30, 58, 138, 0.25) !important;
 }
 
 a[class*="whatsapp"]:hover {
-    box-shadow: 0 6px 30px rgba(37, 211, 102, 0.7) !important;
+    box-shadow: 0 12px 32px rgba(30, 58, 138, 0.3) !important;
     border: none !important;
     outline: none !important;
 }
