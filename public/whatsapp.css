@@ -218,3 +218,38 @@ a.whatsapp-button:active {
     border: none !important;
     outline: none !important;
 }
+
+/* Ensure WhatsApp button stays on top and has proper spacing */
+.whatsapp-float {
+    z-index: 9999 !important;
+}
+
+/* Ensure scroll-to-top button doesn't overlap */
+.scroll-to-top {
+    right: 110px !important;
+    z-index: 998 !important;
+    border: none !important;
+    outline: none !important;
+}
+
+/* Remove any SVG borders */
+svg.whatsapp-icon,
+svg.whatsapp-icon * {
+    border: none !important;
+    outline: none !important;
+    stroke: none;
+}
+
+/* Override any global link styles */
+a[class*="whatsapp"] {
+    border: none !important;
+    outline: none !important;
+    text-decoration: none !important;
+    box-shadow: 0 4px 20px rgba(37, 211, 102, 0.5) !important;
+}
+
+a[class*="whatsapp"]:hover {
+    box-shadow: 0 6px 30px rgba(37, 211, 102, 0.7) !important;
+    border: none !important;
+    outline: none !important;
+}

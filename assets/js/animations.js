@@ -286,19 +286,20 @@ class ScrollToTop {
         button.style.cssText = `
             position: fixed;
             bottom: 30px;
-            right: 30px;
+            right: 110px;
             width: 50px;
             height: 50px;
             border-radius: 50%;
             background: linear-gradient(135deg, #6366F1, #8B5CF6);
             color: white;
             border: none;
+            outline: none;
             cursor: pointer;
             display: none;
             align-items: center;
             justify-content: center;
             font-size: 1.5rem;
-            z-index: 999;
+            z-index: 998;
             box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
             transition: all 0.3s ease;
         `;
