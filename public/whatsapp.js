@@ -6,7 +6,7 @@
 // Configuration
 const WHATSAPP_CONFIG = {
     phoneNumber: '919354811296', // Primary contact number
-    defaultMessage: 'Hello! I am interested in learning more about Harmonious Techsol services.',
+    defaultMessage: 'Hello! I would like to enquire about Harmonious Techsol services. Please provide me with more information.',
     businessName: 'Harmonious Techsol'
 };
 
@@ -49,21 +49,24 @@ function handleWhatsAppClick(e) {
     const pageTitle = document.title;
     const pageUrl = window.location.href;
     
-    // Customize message based on page
+    // Customize message based on page with professional enquiry format
     let message = WHATSAPP_CONFIG.defaultMessage;
     
     if (pageTitle.includes('Services')) {
-        message = 'Hello! I would like to know more about your digital services.';
+        message = 'Hello! I would like to enquire about your digital payment services.\n\nI am interested in:\n• Mobile Recharge\n• Bill Payments\n• AEPS Banking\n• Money Transfer\n\nPlease provide me with complete details and pricing.';
     } else if (pageTitle.includes('Earnings')) {
-        message = 'Hello! I am interested in becoming a retailer and earning commissions.';
+        message = 'Hello! I would like to enquire about becoming a retailer with Harmonious Techsol.\n\nI want to know:\n• Commission rates\n• Registration process\n• Investment required\n• Training & support\n\nPlease guide me on how to get started.';
     } else if (pageTitle.includes('Contact')) {
-        message = 'Hello! I would like to get in touch with your team.';
+        message = 'Hello! I would like to enquire about Harmonious Techsol services.\n\nI need information about:\n• Your services\n• Pricing\n• Registration process\n\nPlease contact me at your earliest convenience.';
     } else if (pageTitle.includes('Dashboard')) {
-        message = 'Hello! I need help with the dashboard features.';
+        message = 'Hello! I need assistance with the dashboard.\n\nI would like help with:\n• Dashboard features\n• Transaction management\n• Reports & analytics\n\nPlease provide support.';
     } else if (pageTitle.includes('About')) {
-        message = 'Hello! I would like to know more about Harmonious Techsol.';
+        message = 'Hello! I would like to enquire about Harmonious Techsol.\n\nI want to know more about:\n• Your company\n• Services offered\n• Business partnership opportunities\n\nPlease share complete information.';
     } else if (pageTitle.includes('Testimonials')) {
-        message = 'Hello! I saw your testimonials and would like to learn more.';
+        message = 'Hello! I saw your testimonials and I am impressed.\n\nI would like to enquire about:\n• Joining as a retailer\n• Success stories\n• Earning potential\n\nPlease provide me with more details.';
+    } else {
+        // Home page or other pages
+        message = 'Hello! I would like to enquire about Harmonious Techsol services.\n\nI am interested in:\n• Digital payment solutions\n• Retailer partnership\n• Commission structure\n\nPlease provide complete information and guide me on next steps.';
     }
     
     // Encode message for URL
@@ -90,6 +93,7 @@ function handleWhatsAppClick(e) {
     
     // Console log for debugging
     console.log('WhatsApp opened with message:', message);
+    console.log('Phone number:', WHATSAPP_CONFIG.phoneNumber);
 }
 
 /**
