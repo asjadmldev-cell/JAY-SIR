@@ -5,7 +5,7 @@
 
 // Configuration
 const WHATSAPP_CONFIG = {
-    phoneNumber: '919354871296', // Primary contact number
+    phoneNumber: '919354811296', // Primary contact number
     defaultMessage: 'Hello! I am interested in learning more about Harmonious Techsol services.',
     businessName: 'Harmonious Techsol'
 };
