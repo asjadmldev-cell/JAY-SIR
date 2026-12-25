@@ -185,8 +185,8 @@ section:nth-child(even) {
 }
 
 .logo-icon {
-    width: 40px;
-    height: 40px;
+    width: 52px;
+    height: 52px;
     border-radius: var(--radius-md);
     display: block;
     flex-shrink: 0;
@@ -199,9 +199,20 @@ body.light-mode .logo-icon {
 }
 
 .logo-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.3;
     font-size: 1.25rem;
     font-weight: 800;
     color: #818CF8;
+}
+
+.logo-tagline {
+    margin-top: 0.25rem;
+    font-size: 0.6rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    color: var(--text-secondary);
 }
 
 body.light-mode .logo-text {

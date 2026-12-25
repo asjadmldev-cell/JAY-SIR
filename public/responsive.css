@@ -89,6 +89,25 @@
     }
 
     /* Header & Navigation */
+    .logo {
+        gap: 0.5rem;
+    }
+
+    .logo-icon {
+        width: 44px;
+        height: 44px;
+    }
+
+    .logo-text {
+        max-width: 8rem;
+        font-size: 0.95rem;
+    }
+
+    .logo-tagline {
+        font-size: 0.5rem;
+        letter-spacing: 0.08em;
+    }
+
     .header {
         padding: 1rem;
     }
